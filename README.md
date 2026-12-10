@@ -42,6 +42,6 @@ Para publicar, sube `jorents-logo.webp`, `calendario-adviento.webp`, `index.html
 
 
 ## Actualización de catálogo
-- Cada producto del catálogo usa una fotografía local individual en `assets/`, con imágenes diferentes por pieza.
+- Cada producto del catálogo usa una fotografía local individual en `la raíz del repositorio (junto a index.html)`, con imágenes diferentes por pieza.
 - Anillos y pulseras requieren seleccionar talla antes de añadirlos a la bolsa; la talla aparece en el resumen del carrito.
 - La sección de testimonios está marcada como ilustrativa para no presentarla como reseñas reales. Sustituir por opiniones verificadas cuando existan.
